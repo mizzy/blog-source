@@ -1,0 +1,161 @@
+---
+title: "YAPC::Tokyo 2026に参加して発表してきた"
+date: 2026-12-01 21:30:55 +0900
+---
+
+[YAPC::Tokyo 2026](https://yapcjapan.org/2026tokyo/)に参加して、「[IaCツールをつくってわかった、使う側からは見えなかった難しさ](https://decks.gosu.ke/yapc-tokyo-2026/)」というタイトルで発表してきた。前夜祭前日のホテル移動から、帰宅までの記録。
+
+## Day -1（ホテルへ移動）
+
+東京ビッグサイト、自宅からだと片道2時間往復4時間かかるので、前夜祭含めて3日間通うのはキツい。なので前夜祭の前の日の夜から移動してホテルに泊まることにした。
+
+<blockquote class="twitter-tweet"><a href="https://x.com/gosukenator/status/2125883922655633468"></a></blockquote> <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+
+ホテルに着いて#yapcramenするか、と思ったが、近くに開いてる店がなかった。
+
+<blockquote class="twitter-tweet"><a href="https://x.com/gosukenator/status/2125947257933680776"></a></blockquote> <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+
+## Day 0（前夜祭）
+
+前夜祭は夜なので、この日はホテルで仕事をしてた。宿泊していた[ダブルツリーbyヒルトン東京有明](https://doubletree-tokyo-ariake.hiltonjapan.co.jp/)、椅子がオカムラのmodeだし、WiFiも快適に使えるので、仕事するにはとても良い環境。
+
+<blockquote class="twitter-tweet"><a href="https://x.com/gosukenator/status/2126075515484467541"></a></blockquote> <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+
+<blockquote class="twitter-tweet"><a href="https://x.com/gosukenator/status/2126085212371312959"></a></blockquote> <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+
+昼飯は有明ガーデンの神座で#yapcramen。
+
+<blockquote class="twitter-tweet"><a href="https://x.com/gosukenator/status/2126147391338532927"></a></blockquote> <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+
+前夜祭前に有明ガーデンのタコベルで腹ごしらえ。
+
+<blockquote class="twitter-tweet"><a href="https://x.com/gosukenator/status/2126227248332284200"></a></blockquote> <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+
+個人スポンサーチケットとスピーカーチケットを持っているので、特製名札が2枚。
+
+<blockquote class="twitter-tweet"><a href="https://x.com/gosukenator/status/2126244919841059275"></a></blockquote> <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+
+riywoくんに超久々に会って握手。
+
+<blockquote class="twitter-tweet"><a href="https://x.com/gosukenator/status/2126465736701059141"></a></blockquote> <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+
+前の週にTechRAMEN 2026 Conferenceでお会いしたつめたいうどんさんと再会。
+
+<blockquote class="twitter-tweet"><a href="https://x.com/gosukenator/status/2126422234369826838"></a></blockquote> <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+
+前夜祭後、すぐにホテルに戻り、翌日の発表に備えてスライドの最終チェック。
+
+<blockquote class="twitter-tweet"><a href="https://x.com/gosukenator/status/2126283432359821813"></a></blockquote> <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+
+<blockquote class="twitter-tweet"><a href="https://x.com/gosukenator/status/2126298580495606240"></a></blockquote> <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+
+
+
+## Day 1
+
+本編1日目。朝から会場入り。
+
+<blockquote class="twitter-tweet"><a href="https://x.com/gosukenator/status/2126473092969164904"></a></blockquote> <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+
+発表が控えていると、そのことが気になってあまり楽しめないので、午前中の早い時間の発表だったのは助かる。
+
+<iframe src="https://decks.gosu.ke/yapc-tokyo-2026/embed/" title="IaCツールをつくってわかった、使う側からは見えなかった難しさ" width="1280" height="720" style="width:100%;height:auto;aspect-ratio:1280 / 720;border:0;" loading="lazy" allowfullscreen></iframe>
+
+詰め込みすぎたため、40分間のほとんどを5分LT並の速度でしゃべったので疲れた。昨年の発表は「わかる」という反応が多かったけど、今年は「面白い」という反応が多かったように思う。楽しんでいただけて良かったです。
+
+<blockquote class="twitter-tweet"><a href="https://x.com/gosukenator/status/2126506196257636825"></a></blockquote> <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+
+PCを持ち歩いて移動するのは疲れたので、いったんホテルに戻ってPCを置いてから、昼飯を食べて午後のセッションに参加。
+
+<blockquote class="twitter-tweet"><a href="https://x.com/gosukenator/status/2126524953847894395"></a></blockquote> <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+
+午後は踊り場への参加から。
+
+<blockquote class="twitter-tweet"><a href="https://x.com/gosukenator/status/2126548106334613814"></a></blockquote> <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+
+<blockquote class="twitter-tweet"><a href="https://x.com/gosukenator/status/2126558402826657984"></a></blockquote> <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+
+そしてfujiwaraさんのキーノート。
+
+<script defer class="speakerdeck-embed" data-id="298b5a1fec514c3892a9d4e59e7bf2cf" data-ratio="1.7777777777777777" src="//speakerdeck.com/assets/embed.js"></script>
+
+ecspressoをお手本にしたデプロイツールがAWS BatchやCloud Run向けに他の人から次々と生まれている、という話から始まり、その広がりを家系ラーメンの系譜になぞらえつつ、自身のOSSとの関わりを振り返る内容。
+
+プラグインを書いていた頃は、隙間の形はフレームワーク側が決めてくれていた。それがクラウドになって、サービスとサービスの間の隙間を自分で見つけ、その形も自分で決める必要が出てきた。ecspressoはそうした「隙間家具OSS」のひとつで、対象をタスク定義とサービスだけに絞り、それ以外はTerraformに任せる、という線引きをしている。最後は、patchをつくったLarry WallがPerlをつくったように、大きなものも小さなものも、すべては世界に当てるパッチである、と締めくくられた。
+
+fujiwaraさんの「隙間家具OSS」、公私ともにめちゃめちゃお世話になってるし、自分もfujiwara-wareの[ecrm](https://github.com/fujiwara/ecrm)にインスパイアされて、[tdrm](https://github.com/mizzy/tdrm)という隙間家具OSSをつくった。
+
+そして実は、fujiwaraさんのこのスライドは、自分が開発している[Peitho](https://peitho.gosu.ke/)でつくられ、発表もされている。YAPCのキーノートという大事な場で、Peithoを採用してくださったのはとても光栄。
+
+また、tokuhiromさんから自分のトークへのフィードバックをいただいた。
+
+<blockquote class="twitter-tweet"><a href="https://x.com/gosukenator/status/2126692698136682940"></a></blockquote> <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+
+<blockquote class="twitter-tweet"><a href="https://x.com/gosukenator/status/2126696485027020932"></a></blockquote> <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+
+自分の発表終わりの質問でもあったけど、IaCツールを作る側として、クラウド事業者が提供するAPIは所与のもので変えられない、という思い込みがあって、フィードバックすることを考えていなかった。そもそも、そういった公式な窓口がない、というのもあるけど。発表聞いて頂いた中に、tokuhiromさんやfujiwaraさんといった、さくらインターネットの中の人がいるので、今後ぜひその辺りのフィードバックをさせてもらいたいです。
+
+## Day 2
+
+本編2日目。
+
+<blockquote class="twitter-tweet"><a href="https://x.com/gosukenator/status/2126805381016072427"></a></blockquote> <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+
+riywoくんの発表に備えて事前準備。
+
+<blockquote class="twitter-tweet"><a href="https://x.com/gosukenator/status/2126814354297495718"></a></blockquote> <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+
+結局、riywoくんがスクリーンに映していたのを見るだけになったけど、ハンズオンコンテンツは自宅からでも触れるし、今後コンテンツを充実していくということなので、繰り返し・継続的に学ばせてもらおうと思っている。
+
+<iframe class="hatenablogcard" style="width:100%;height:155px;max-width:680px;" src="https://hatenablog-parts.com/embed?url=https%3A%2F%2Ftransformer-dojo.opsbr.dev%2F" frameborder="0" scrolling="no"></iframe>
+
+この辺りは、CarinaにAIを組み込もうと思って、[mizzy/pyxis](https://github.com/mizzy/pyxis)という推論エンジンを実装し、AIに解説をさせてそれをブログ記事にしていた。が、ある程度動いた段階で満足して進んでいないのと、理解も全然追いついていないので、riywoくんの発表を聞いたり、[riywoくんからの自分のトークへのフィードバック](https://blog.riywo.com/2026/12/attending-yapc-2026/)を見て、改めてこのあたりをちゃんと進めていこう、と思った。
+
+以下のポストは、[馮さんのトーク](https://fortee.jp/yapc-tokyo-2026/proposal/63eabba3-72c2-47cb-a7b8-a07d75c758d3)を聴こうと思って、その前の[古川さんのトーク 持続可能なコミュニティとは何か](https://fortee.jp/yapc-tokyo-2026/proposal/5bce09d0-d55e-4ca9-a0cd-8cddb19c17e1)の時に部屋に入ろうと並んでた時の会話。
+
+
+<blockquote class="twitter-tweet"><a href="https://x.com/gosukenator/status/2126911211057107385"></a></blockquote> <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+
+<script defer class="speakerdeck-embed" data-id="830e73274bd44a27a4a7004233f43d57" data-ratio="1.7777777777777777" src="//speakerdeck.com/assets/embed.js"></script>
+
+古川さんのトークは、JSConf JPを7年続けてきた経験をもとに、コミュニティを続けることについて話したもの。JSConf JPは持続可能になっているわけではなく、オーガナイザーである古川さんが続けられる範囲で続けているから長続きしているだけ、という前置きのあと、長続きの秘訣として、大きくしない、私物化する、お金で解決できるところはお金で解決する、の3つを挙げていた。後半では、オーガナイザーも交代できるように組織をつくり、次の世代にバトンを渡していけるのが本当の意味での持続可能なコミュニティだとしつつ、自分はそれを目指していない、とも話していた。
+
+中でも「私物化する」という言葉が良かった。CfPの採択も、スタッフの投票で過半数に届かなかったものは古川さんがバランスを見て決めていて、テーマも自分が聞きたいものにしている。それによって自分も勉強になるし、「要は自分も参加して楽しいと思えるかが重要」とのこと。コミュニティ運営は参加者のことを考えすぎると疲れてしまいがちだけど、まず自分が楽しめる場にすることが、結果的にモチベーションを保って長く続けることにつながる、というのは納得感があった。
+
+そしてLTの銅鑼パーソンがスペシャルすぎた。
+
+<blockquote class="twitter-tweet"><a href="https://x.com/gosukenator/status/2126937454800498871"></a></blockquote> <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+
+最後は牧さんのキーノート。
+
+[![キャリアについて一つだけ伝えるなら](https://lestrrat.github.io/slides/yapc-tokyo-2026/og.png)](https://lestrrat.github.io/slides/yapc-tokyo-2026/)
+
+[キャリアについて一つだけ伝えるなら](https://lestrrat.github.io/slides/yapc-tokyo-2026/)
+
+Day 1のfujiwaraさんのキーノートに続き、Day 2の牧さんのキーノートもPeithoでつくられ、発表されている。両日のキーノートで使っていただけたのは本当にありがたい。
+
+光栄なのだが、開発者としては、発表中にバグで固まったりしないかヒヤヒヤしていた。幸い固まることはなかったのだが、発表中にマシンがスリープしないよう保護する機能を入れてなかったため、何度かスリープしてしまった…ので、その場で対応して即リリースした。
+
+<blockquote class="twitter-tweet"><a href="https://x.com/gosukenator/status/2126967345185005657"></a></blockquote> <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+
+自分ももちろんだが、[macopyさん](https://x.com/mackee_w)も以前からPeithoを使ってくださっているので、今回のYAPCの発表の一部をPeithoが支えていたということが少しうれしい。
+
+終了後、有明ガーデンで飯を食っていたのだが、隣の隣でスタッフのみなさんが打ち上げしているところに遭遇。かるぱさんやpapixさんやスタッフのみなさんに、「おつかれさまでした、ありがとうございました」と直接お礼を伝えることができてよかった。
+
+## Day 3
+
+<blockquote class="twitter-tweet"><a href="https://x.com/gosukenator/status/2127162798564430237"></a></blockquote> <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+
+飯を食った後、少し部屋で休んでから、荷造りをして帰宅の途へ。
+
+<blockquote class="twitter-tweet"><a href="https://x.com/gosukenator/status/2127211206712906084"></a></blockquote> <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+
+このホテル、SRE NEXTの時も車で来て泊まったのだが、駐車券が精算機にリジェクトされて出られなかった。結局、スタッフの人に直接支払い手書きの領収書をもらって、手動で開けてもらって出たのだが、おつりがないというので、近くのコンビニに細かいお金をつくりに行ったりして時間がかかったので、またそうなったらいやだな、と思いながら出庫。今回は大丈夫だった。
+
+<blockquote class="twitter-tweet"><a href="https://x.com/gosukenator/status/2127227970725233128"></a></blockquote> <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+
+トイレ行きたくなって立ち寄ったPAにラーメンがあったので最後の#yapcramen。
+
+<blockquote class="twitter-tweet"><a href="https://x.com/gosukenator/status/2127256780665446767"></a></blockquote> <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+
+お祭りが終わって日常に戻った。
