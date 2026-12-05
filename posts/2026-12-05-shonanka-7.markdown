@@ -1,0 +1,49 @@
+---
+title: "湘.なんか #7に参加して発表してきた"
+date: 2026-12-05 22:05:37 +0900
+---
+
+<iframe class="hatenablogcard" style="width:100%;height:155px;max-width:680px;" src="https://hatenablog-parts.com/embed?url=https%3A%2F%2Fshonanka.connpass.com%2Fevent%2F408918%2F" frameborder="0" scrolling="no"></iframe>
+
+先日YAPC::Tokyo 2026で発表してきて、とても楽しかったのだけど、YAPCは規模が大きいし、自分にとって特別なイベントなので、あの場での発表は準備も含めて結構しんどい。年に1回もやれば十分、という感じ。なので、今後は小規模なイベントで気軽に参加したり発表したりする、ということをやっていこうかな、と思ったのと、湘.なんかの運営メンバーや参加者はYAPCに関わっていた方が多いので、YAPCロスも埋められるかな、と思ったのが参加の動機。
+
+あと、最近車を買い替えたのだけど、以前の車はディーラーに定期点検等で行く度に「もっと乗ってください」と言われていたので、今度はもっと乗る機会増やすか、というのもあって参加することにした。
+
+藤沢に車で行くのははじめてなので、時間が読めないな、と思って早く出たら、早く着きすぎた。
+
+<blockquote class="twitter-tweet"><a href="https://x.com/gosukenator/status/2129083495922401751"></a></blockquote> <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+
+会場となるフジサワ名店ビル、デイリーポータルZで見覚えがあるな、と思って記事を読み返して、気になっていた「コーヒーショップ海」に行ってみた。
+
+<iframe class="hatenablogcard" style="width:100%;height:155px;max-width:680px;" src="https://hatenablog-parts.com/embed?url=https%3A%2F%2Fdailyportalz.jp%2Fkiji%2Ffujisawa_meiten_building_forever" frameborder="0" scrolling="no"></iframe>
+
+最初は温かいコーヒーを飲むつもりだったが、店内が少し暑かったので、コーヒーシェイクを注文した。
+
+<blockquote class="twitter-tweet"><a href="https://x.com/gosukenator/status/2129084494133297657"></a></blockquote> <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+
+コーヒーショップ海、割と混んでいたのであまりゆっくりせずに、コーヒーシェイクを飲んですぐにお店を出て、しばらく周辺をぶらついてから会場に向かった。
+
+<blockquote class="twitter-tweet"><a href="https://x.com/gosukenator/status/2129100348853985489"></a></blockquote> <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+
+最初、参加だけで発表するつもりはなかったのだけど、当日に朝にconnpassのページを見たら、まだ発表枠が空いていたので、せっかくだし、はじめての参加なので自己紹介も兼ねて発表するか、という感じでしてきた。発表はSapporo.sre #1のリプレイ。
+
+<iframe src="https://decks.gosu.ke/sapporo-sre-1/embed/" title="Carina: A strongly typed infrastructure management tool" width="1280" height="720" style="width:100%;height:auto;aspect-ratio:1280 / 720;border:0;" loading="lazy" allowfullscreen></iframe>
+
+
+「湘.なんか」というイベント名の通り、なんでもありなイベントで楽しかった。ただ、運営の意図としては、もっとハードルを低くしたい、技術関係なくてもOK、とのことだったので、次はもっと緩い、技術関係ない発表でもさせてもらおうかな、と思っている。
+
+そうそう、papixさん、まこぴーさんの発表で、自作の[Peitho](https://peitho.gosu.ke/)が使われていた。
+
+<blockquote class="twitter-tweet"><a href="https://x.com/masawada/status/2129196769934520338"></a></blockquote> <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+
+masawadaさんにも褒めていただいてうれしい。
+
+<blockquote class="twitter-tweet"><a href="https://x.com/masawada/status/2129199699353886795"></a></blockquote> <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+
+Peitho、どうせ自分しか使わんだろう、という感じでつくったのだけど、割と使ってくださる方が増えていて、もっとわかりやすい名前にしとけばよかったかな、と思ったりもしている。
+
+<iframe class="hatenablogcard" style="width:100%;height:155px;max-width:680px;" src="https://hatenablog-parts.com/embed?url=https%3A%2F%2Fja.wikipedia.org%2Fwiki%2F%25E3%2583%259A%25E3%2582%25A4%25E3%2583%2588%25E3%2583%25BC" frameborder="0" scrolling="no"></iframe>
+
+その後の懇親会も楽しかった。また参加します。1/8(金)の新年会はBuriKaigi参加のため行けないため、1/30(土)に開催予定の#8に参加予定。
+
+<blockquote class="twitter-tweet"><a href="https://x.com/gosukenator/status/2129193697632034974"></a></blockquote> <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
