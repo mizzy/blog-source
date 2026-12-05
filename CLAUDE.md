@@ -42,7 +42,11 @@ nebel new "Post Title"
 
 ### Preview changes locally
 
-After generating, view the files in the `public/` directory with a local web server.
+```bash
+nebel serve
+```
+
+Serves `public/` at `http://localhost:4000/` and regenerates on changes. Use `--addr` to change the address.
 
 ### Run pre-commit checks
 
