@@ -58,6 +58,8 @@ peitho export pptx deck.md -o out.pptx
 
 なお、スライドで使っているNoto Sans JPをこのMacにはインストールしていないので、PowerPointでは日本語のフォントが別のものに置き換わっている。
 
+また、このスライドはそのままだと`export pptx`に失敗する。テーマのCSSが、存在しないCSSを`@import`している行があるため。`peitho build`や`export pdf`はこれを無視して進むのだけど、`export pptx`だけがエラーになる（[issue #829](https://github.com/mizzy/peitho/issues/829)）。今回はその行を外してから書き出している。こちらは対応中。
+
 表紙。
 
 ![表紙をpeitho previewで表示したところ](/images/2026/12/peitho-pptx-cover-preview.png)
